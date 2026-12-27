@@ -1,5 +1,3 @@
-# Hi there, I'm the Blue Kiwi Dev
-
 ## About Me
 I'm a backend developer specialising in **Go** and **C++**.
 Outside of coding, I enjoy **electrical engineering**, working with **Raspberry Pis** and **Arduinos**.  
@@ -9,16 +7,5 @@ _Jk, frontend is way too hard and time consuming... Maybe later™_
 
 ---
 
-## 🛠 Skills
-- **Backend:** Go, C++, Rust-ish(working on it)
-- **Hardware & Electronics:** Raspberry Pi, Arduino
-
----
-
-## 📂 Featured Projects
-[Look at my website](https://mdmarkus.dev)
-
----
-
-## 💡 Favourite Quote
+And like I always say...
 > *"It isn't my problem... Until it is".*
